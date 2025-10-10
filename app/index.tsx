@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import {
   View,
-  Button,
   StyleSheet,
   Text,
   Modal,
@@ -9,6 +8,7 @@ import {
   TouchableOpacity,
 } from "react-native";
 import SearchPanel from "./searchPanel";
+import TeamPanel from "./teamPanel";
 
 const App: React.FC = () => {
   const [activeTeam, setActiveTeam] = useState<"sending" | "receiving" | null>(null);
@@ -45,15 +45,18 @@ const App: React.FC = () => {
         </TouchableOpacity>
       </View>
       
-      <View
-        style={{
-          borderBottomColor: '#555555ff',
-          borderBottomWidth: 6,
-          width: '100%',
-          marginTop: 10,
-        }}
-      />
-
+      //this is the divider line
+      <View style={{ width: "100%", flexDirection: "column" }}>
+  <View
+      style={{
+        borderBottomColor: "#555555ff",
+        borderBottomWidth: 6,
+        width: "100%",
+        marginTop: 10,
+      }}
+    />
+    <TeamPanel/>
+</View>
       <Modal
         animationType="fade"
         transparent={true}
@@ -69,11 +72,6 @@ const App: React.FC = () => {
           )}
         </View>
       </Modal>
-
-      <View style={styles.selectedPlayers}>
-        <Text>Selected Sending Player: {selectedSendingPlayer || "None"}</Text>
-        <Text>Selected Receiving Player: {selectedReceivingPlayer || "None"}</Text>
-      </View>
     </View>
   );
 };

@@ -27,6 +27,8 @@ const styles = StyleSheet.create({
     borderRadius: 5,
     paddingHorizontal: 10,
     marginBottom: 5,
+    marginTop: 15,
+    width: "85%"
   },
 });
 
