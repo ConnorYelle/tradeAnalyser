@@ -5,7 +5,7 @@ const TeamPanel: React.FC = () => {
 return (
 	<View style={styles.teamContainer}>
 		{Array.from({ length: 10 }).map((_, index) => (
-        <TouchableOpacity key={index} style={styles.teamSlots} onPress={}>
+        <TouchableOpacity key={index} style={styles.teamSlots}>  {/* add onPress() that opens league panel*/}
 		<Text style={styles.plusText}>+</Text>
         </TouchableOpacity>
 		))}

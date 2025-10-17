@@ -12,7 +12,7 @@ const SearchInput: React.FC<SearchInputProps> = ({ query, setQuery }) => {
       style={styles.input}
       placeholder="Search player..."
       value={query}
-      onChangeText={setQuery} // matches the prop name
+      onChangeText={setQuery}
     />
   );
 };

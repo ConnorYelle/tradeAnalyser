@@ -35,7 +35,6 @@ const App: React.FC = () => {
       <Text style={styles.title}>Sending Team</Text>
       <Text style={styles.title}>Receiving Team</Text>
 
-
       <View style={styles.topPanel}>
         <TouchableOpacity style={styles.addPlayerButtonA} onPress={() => openPanel("sending")}>
           <Text style={{ color: "white", fontSize: 15, fontWeight: 'bold'}}>{selectedSendingPlayer || "Add Player"}</Text>
@@ -45,7 +44,6 @@ const App: React.FC = () => {
         </TouchableOpacity>
       </View>
       
-      //this is the divider line
       <View style={{ width: "100%", flexDirection: "column" }}>
   <View
       style={{
